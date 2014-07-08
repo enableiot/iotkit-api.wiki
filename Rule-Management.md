@@ -1,0 +1,49 @@
+This API is used to manage Rules.
+A Rule is an association between one or more device's components, a set of conditions for those components, and a number of actions that have to be triggered in case those conditions are met.
+
+### Create a Rule
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+
+    Request
+    POST /accounts/{accountId}/rules
+
+    {
+      "name": "Test Rule",
+      "description": "This is a test rule",
+      "priority": "Medium",
+      "type": "Regular",
+      "status": "Active",
+      "resetType": "Automatic",
+      "actions": [
+        {
+          "type": "mail",
+          "target": [
+            "girrafeffyss-0685@yopmail.com"
+          ]
+        }
+      ],
+      "population": {
+        "ids": [ "685.1.1.1" ],
+        "attributes": null
+      },
+      "conditions": {
+        "operator": "OR",
+        "values": [
+          {
+            "component": {
+              "dataType": "Number",
+              "name": "Temp.01.1"
+            },
+            "type": "basic",
+            "values": [ "25" ],
+            "operator": ">"
+          }
+        ]
+      }
+    }
+    
+    Response 201 CREATED (application/json)
+***
