@@ -1,5 +1,3 @@
-This API represents an external service for interacting with the enableiot.com system
+Welcome to the iotkit-api wiki!
 
-## API Services
-
-Api has moved to [New API Home](https://github.com/enableiot/iotkit-agent/wiki/Api-Home)
+Visit [[Api Home]] to learn about our REST Api 
