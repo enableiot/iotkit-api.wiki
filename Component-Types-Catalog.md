@@ -8,7 +8,7 @@ The catalog comes with *default* (built-in) component types which are available 
 These components will have the `default` field set to true.
 Each account can additionaly define *custom* component type which will be available only within that account. 
 
-A *Component-Type ID* is always a concatenation of its dimension and its version, seperated by a single period: e.g. "temperature.v1.0" or "humidity.v2.0".
+A *Component-Type ID*, which is account-level unique is a concatenation of its dimension and its version, seperated by a single period: e.g. "temperature.v1.0" or "humidity.v2.0".
 
 See Device Registration for an example of registering list of components associated to a Device.
 ***
