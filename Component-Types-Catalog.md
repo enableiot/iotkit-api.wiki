@@ -1,7 +1,12 @@
 The Component Types Catalog API is a REST Service for maintaining a list of capabilities (with its associated data) that components connected to enableiot platform expose.
+
 There are two main types of components:
 * Sensor
 * Actuator 
+
+The catalog comes with *default* (built-in) component types which are available to all accounts (see the list [here](Component Types List)).
+These components will have the `default` field set to true.
+Each account can additionaly define *custom* component type which will be available only within that account. 
 
 A *Component-Type ID* is always a concatenation of its dimension and its version, seperated by a single period: e.g. "temperature.v1.0" or "humidity.v2.0".
 
