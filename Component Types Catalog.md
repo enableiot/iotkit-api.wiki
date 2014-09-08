@@ -70,6 +70,7 @@ Get a complete description of a component type specified by Id
         "id":"powerswitch.v2.0",
         "dimension": "powerswitch",
         "version": "2.0",
+        "default": true,
         "type": "actuator",
         "dataType":"Number",
         "format": "float",
