@@ -4,6 +4,7 @@ There are two main types of components:
 * Actuator 
 
 A *Component-Type ID* is always a concatenation of its dimension and its version, seperated by a single period: e.g. "temperature.v1.0" or "humidity.v2.0".
+
 See Device Registration for an example of registering list of components associated to a Device.
 ***
  
