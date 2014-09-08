@@ -87,7 +87,7 @@ Get a complete description of a component type specified by Id
 | 5404 | 404 | Component does not exist |
 
 ***
-### Create a new Component
+### Create a new custom Component
 When creating a brand new component, dimension and version attributes are used for determining if the component exists. If not, a new component is created which auto-generated id results the concatenation of dimension and version values.
 
 |Param|Type|Description|Value|
