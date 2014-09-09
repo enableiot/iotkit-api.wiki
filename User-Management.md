@@ -45,6 +45,10 @@ This API handles Users
                 "healthTimePeriod":86400
             }
         },
+        "attributes":{
+            "phone":"123456789",
+            "another_attribute":"another_value"
+        }
         "email":"user1@example.com",
         "termsAndConditions":true,
         "verified":true
@@ -65,6 +69,11 @@ This API handles Users
             "b74729f9-d608-4a23-bef1-93ef57019344":"admin",
             "f648e7be-06eb-4d21-920c-3e451d585af9":"admin"                
         }, 
+        "attributes":{
+            "phone":"123456789",
+            "another_attribute":"another_value",
+            "new":"next_string_value"
+        }
         "email":"user1@example.com", 
         "verified":true,
         "termsAndConditions":true
@@ -82,6 +91,6 @@ Delete a User.
 | userId | URL Slug | The ID of a User | 53e95985c8406a147700b94d |
     
     Request
-    DELETE /accounts/{accountId}/users/{userId}
+    DELETE /users/{userId}
 
-    Response 204 NO CONTENT
+    Response 200
