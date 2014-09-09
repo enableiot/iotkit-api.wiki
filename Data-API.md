@@ -71,7 +71,7 @@ Retrieve data from specific device.
       },
       "metrics": [
         {
-          "id": "<cid>",
+          "id": "<component_id>",
           "op": "none" // currently it's the only value supported
         }
       ]
@@ -118,7 +118,7 @@ Here are some examples:
       },
       "metrics": [
         {
-          "id": "component_type_id",
+          "id": "component_id",
           "op": "none"
         }
       ]
@@ -137,7 +137,7 @@ Here are some examples:
       },
       "metrics": [
         {
-          "id": "component_type_id",
+          "id": "component_id",
           "op": "none"
         }
       ]
@@ -156,7 +156,7 @@ Here are some examples:
       },
       "metrics": [
         {
-          "id": "component_type_id",
+          "id": "component_id",
           "op": "none"
         }
       ],
@@ -168,7 +168,7 @@ Here are some examples:
 
 ####Device List Example
 
-Get observations timestamped in the last 24 hours, for all of the time series with a type of "temperature.v1.0" for devices "60-03-80-96-05-d8" and "22-14-21-48-59-4e":
+Get observations timestamped in the last 24 hours, from components with ids "e3a48caa-e4c5-46bb-951e-8f9d0a4be516" and "76a95112-2159-4ee6-8e91-6a69b9c51edc" installed on devices "60-03-80-96-05-d8" and "22-14-21-48-59-4e":
 ```
 {
   "from": -86400,
@@ -177,7 +177,11 @@ Get observations timestamped in the last 24 hours, for all of the time series wi
   },
   "metrics": [
     {
-      "id": "temperature.v1.0",
+      "id": "e3a48caa-e4c5-46bb-951e-8f9d0a4be516",
+      "op": "none"
+    },
+    {
+      "id": "76a95112-2159-4ee6-8e91-6a69b9c51edc",
       "op": "none"
     }
   ]
@@ -204,28 +208,24 @@ Get observations timestamped in the last 24 hours, for all of the time series wi
         "series": [
             {
                 "deviceId": "D1",
-                "componentId": "436e7e74-6771-4898-9057-26932f5eb7e1",
-                "componentName": "Temperature 1",
-                "attributes" : {
-                    "type": "number",
-                    "format": "long"
-                },
+                "deviceName": "D1",
+                "componentId": "e3a48caa-e4c5-46bb-951e-8f9d0a4be516",
+                "componentName": "temp",
+                "componentType": "temperature.v1.0",                
                 "points": [
                     {"ts":9874569871, "value":25},
                     {"ts":9874569899, "value":24}
                 ]
             },
             {
-                "deviceId": "D1",
-                "componentId": "436e7e74-6771-4898-9057-26932f5eb722",
+                "deviceId": "D2",
+                "deviceName": "D2",
+                "componentId": "76a95112-2159-4ee6-8e91-6a69b9c51edc",
                 "componentName": "Humidity 1",
-                "attributes" : {
-                    "type": "number",
-                    "format": "percentage"
-                },
+                "componentType": "humidity.v1.0",                
                 "points": [
-                    {"ts":9874569871,"value":"55%"},
-                    {"ts":9874569899,"value":"65%"}
+                    {"ts":9874569871,"value":"55"},
+                    {"ts":9874569899,"value":"65"}
                 ]
             }            
         ]
