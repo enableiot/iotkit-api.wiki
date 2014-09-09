@@ -59,13 +59,11 @@ Get full detail for specific device for the specified account.
                     "type": "temperature.v1.0"
                 }
             ],
-            "attributes":{
-                "agent_version":"1.5.0",
-                "hardware_vendor":"Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz",
-                "hardware_model":"linux",
-                "Model Name":"x64",
-                "Firmware Version":"3.5.0-23-generic"
-            }
+            "attributes": {
+		"vendor": "intel",
+		"platform": "x86",
+		"os": "linux"
+           }
     }
 
 ***
