@@ -60,9 +60,9 @@ Get full detail for specific device for the specified account.
                 }
             ],
             "attributes": {
-		"vendor": "intel",
-		"platform": "x86",
-		"os": "linux"
+                "vendor": "intel",
+                "platform": "x86",
+                "os": "linux"
            }
     }
 
