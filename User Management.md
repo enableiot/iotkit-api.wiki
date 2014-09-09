@@ -48,7 +48,7 @@ This API handles Users
         "attributes":{
             "phone":"123456789",
             "another_attribute":"another_value"
-        }
+        },
         "email":"user1@example.com",
         "termsAndConditions":true,
         "verified":true
@@ -73,7 +73,7 @@ This API handles Users
             "phone":"123456789",
             "another_attribute":"another_value",
             "new":"next_string_value"
-        }
+        },
         "email":"user1@example.com", 
         "verified":true,
         "termsAndConditions":true
