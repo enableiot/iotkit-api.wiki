@@ -168,7 +168,7 @@ Here are some examples:
 
 ####Device List Example
 
-Get observations timestamped in the last 24 hours, from components with ids "e3a48caa-e4c5-46bb-951e-8f9d0a4be516" and "76a95112-2159-4ee6-8e91-6a69b9c51edc" installed on devices "60-03-80-96-05-d8" and "22-14-21-48-59-4e":
+Get observations timestamped in the last 24 hours, from components with ids "e3a48caa-e4c5-46bb-951e-8f9d0a4be516" and "76a95112-2159-4ee6-8e91-6a69b9c51edc" installed on devices with ids "60-03-80-96-05-d8" and "22-14-21-48-59-4e":
 ```
 {
   "from": -86400,
