@@ -23,7 +23,7 @@ This API handles Accounts and User related operations
         "cd_model_frequency":604800,
         "cd_execution_frequency":600,
         "data_retention":0,
-        "id":"321ef007-8449-477f-9ea0-d702d77e64b9"}'
+        "id":"321ef007-8449-477f-9ea0-d702d77e64b9"
     }
 ***
 
@@ -137,7 +137,7 @@ Deletes an Account and all its data.
 
     Response 204 NO CONTENT
 
-### Get users associated with account.
+### Get user associated with account.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
@@ -149,11 +149,11 @@ Deletes an Account and all its data.
     GET /accounts/{accountId}/users
 
     Response 200 OK (application/json)
-    [
-      {
+    
+    {
         "id": "53fdff4418b547e4241b8358",
         "accounts": {
-           "321ef007-8449-477f-9ea0-d702d77e64b9": "admin"
+            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin"
         },
         "attributes":{
             "phone":"123456789",
@@ -162,5 +162,30 @@ Deletes an Account and all its data.
         "email": "your@email.com",
         "termsAndConditions": true,
         "verified": true
-      }
-    ]
+    }
+    
+
+### Update a User associated with an account
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
+
+    Request
+    PUT /users/{userId}
+    {
+        "id": "53fdff4418b547e4241b8358",
+        "accounts": {
+            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin"
+        },
+        "attributes":{
+            "phone":"123456789",
+            "another_attribute":"another_value",
+            "new":"next_string_value"
+        },
+        "email": "your@email.com",
+        "termsAndConditions": true,
+        "verified": true
+    }    
+    Response 200
+***
