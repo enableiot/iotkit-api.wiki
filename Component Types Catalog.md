@@ -50,6 +50,49 @@ Get a list of all Component Types, with minimal data for each component
 		},		
 	]
 
+Get a list of all Component Types, with detailed data for each component
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+
+    Request
+    GET /accounts/{accountId}/cmpcatalog?full=true
+
+	Response
+	HTTP 200 OK
+	[
+		{                        
+                        "id":"temperature.v1.0",
+                        "dimension": "temperature",
+                        "version": "1.0",
+                        "default": true,
+                        "type": "sensor",
+                        "dataType":"Number",
+                        "format": "float",
+                        "min": 0,
+                        "max": 100,
+                        "measureunit": "Percent (%)",
+                        "display": "Dimmer",
+                        "href": "<protocol>://<server:port>/cmpcatalog/temperature.v1.0"
+		},
+		{                        
+                        "id":"powerswitch.v2.0",
+                        "dimension": "powerswitch",
+                        "version": "2.0",
+                        "default": true,
+                        "type": "sensor",
+                        "dataType":"Number",
+                        "format": "float",
+                        "min": 0,
+                        "max": 1,
+                        "measureunit": "Boolean",
+                        "display": "Dimmer",
+                        "href": "<protocol>://<server:port>/cmpcatalog/powerswitch.v2.0"
+		}
+	]
+
 for a List of Currently Supported Component Types, [go here](Component Types List)
 ***
 
