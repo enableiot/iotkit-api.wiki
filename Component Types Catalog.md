@@ -173,7 +173,9 @@ When creating a brand new component, dimension and version attributes are used f
 #### Errors
 | Error code | HTTP status code | Rationale |
 |------------|------------------|-----------|
+| 5400 | 400 | Component has some invalid data |
 | 5409 | 409 | Component already exist |
+| 5411 | 411 | Invalid parameter name |
 
 ***
 ### Update a Component
@@ -214,4 +216,6 @@ Updates a component type definition by creating a brand new component which defi
 #### Errors
 | Error code | HTTP status code | Rationale |
 |------------|------------------|-----------|
+| 5400 | 400 | Component has some invalid data |
 | 5404 | 404 | Component does not exist |
+| 5411 | 411 | Invalid parameter name |
