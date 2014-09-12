@@ -93,4 +93,4 @@ Delete a User.
     Request
     DELETE /users/{userId}
 
-    Response 200
+    Response 204
