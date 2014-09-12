@@ -18,8 +18,8 @@ Get a list of all Component Types, with minimal data for each component
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
 
     Request
     GET /accounts/{accountId}/cmpcatalog
@@ -54,8 +54,8 @@ Get a list of all Component Types, with detailed data for each component
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
 
     Request
     GET /accounts/{accountId}/cmpcatalog?full=true
@@ -101,8 +101,8 @@ Get a complete description of a component type specified by Id
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
 |ComponentId|URL Slug|The ID of a specific component on Domain's catalog|powerswitch.v2.0|
     Request
     GET /accounts/{accountId}/cmpcatalog/{componentId}
@@ -135,8 +135,8 @@ When creating a brand new component, dimension and version attributes are used f
 
 |Param|Type|Description|Value|
 |-----|:--:|-----------|-----|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
 
 [This schema](https://github.com/enableiot/iotkit-ui/blob/master/public-interface/lib/schema-validator/schemas/component.json) describes body required attributes and their expected format.
 
@@ -181,8 +181,8 @@ Updates a component type definition by creating a brand new component which defi
 
 |Param|Type|Description|Value|
 |-----|:--:|-----------|-----|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |534da46c820cb9f74a0d3de6|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+|accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
 |ComponentId|URL Slug|The ID of a specific component on Domain's catalog|temperature.v2.0|
 
 [This schema](https://github.com/enableiot/iotkit-ui/blob/master/public-interface/lib/schema-validator/schemas/component.json) describes body required attributes and their expected format.
