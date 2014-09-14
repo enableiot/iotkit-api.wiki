@@ -10,7 +10,7 @@ Each account can additionaly define *custom* component type which will be availa
 
 A *Component-Type ID*, which is account-level unique is a concatenation of its dimension and its version, seperated by a single period: e.g. "temperature.v1.0" or "humidity.v2.0".
 
-See Device Registration for an example of registering list of components associated to a Device.
+See [Device Registration](Device-Management#create-a-device) for an example of registering list of components associated to a Device.
 ***
  
 ### List all Component Types for an Account
