@@ -50,7 +50,7 @@ Get a list of all Component Types, with minimal data for each component
 		},		
 	]
 
-Get a list of all Component Types, with detailed data for each component
+Get a list of all Component Types, with detailed data for each component (using the `full` url parameter)
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
