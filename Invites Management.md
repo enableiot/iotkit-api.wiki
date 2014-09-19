@@ -1,1 +1,0 @@
-This API handles Invites related operations
