@@ -59,8 +59,28 @@ Get a list of all rules for the specified account.
 
     Request
     GET /accounts/{accountId}/rules
+    
+    [
+    {
+        "externalId": 6831,
+        "name": "rule2",
+        "description": "test rule",
+        "owner": "test@gmail.com",
+        "naturalLanguage": "temperatura Equal 45 Or ",
+        "type": "Regular",
+        "creationDate": 1411119645083,
+        "lastUpdateDate": 1411119645083,
+        "resetType": "Manual",
+        "priority": "Low",
+        "status": "Active",
+        "population": {},
+        "conditions": {
+            "operator": "OR",
+            "values": []
+        }
+    }
+    ]
+    
+    Response 200 OK (application/json)
 
-Response 200 OK (application/json)
-{
-}
-
+***
