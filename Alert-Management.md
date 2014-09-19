@@ -147,18 +147,19 @@ Change alert status to - "Closed".
 
 ***
 
-### Reset Alert
+### Update Alert status
 
-Change alert status to - "Closed".
+Change status of the Alert. Status should have one of the following values: ['New',  'Open', 'Closed']
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
+|statusName|URL Slug|The Name of a new alert status|"Closed"|
 
     Request
-    PUT /accounts/{accountId}/alerts/{alertId}/reset
+    PUT /accounts/{accountId}/alerts/{alertId}/status/{statusName}
     
     Response 200 OK 
 
