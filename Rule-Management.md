@@ -142,6 +142,41 @@ Create a rule with a status - "Draft" for the specified account.
     }
 ***
 
+### Update a Status of a Rule
+
+Update the status of the rule. Cannot be used for changing the status of draft rule. Status value should be one of the following: ["Active", "Archived", "On-hold"]
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+|ruleId|URL Slug|The ID of a Rule|2c6cbf002516cf81913471da4d41daed212bde8f|
+
+    Request
+    PUT /accounts/{accountId}/rules/status
+    {
+        "status": "Archived",
+    }
+    
+    Response 200 OK (application/json)
+    {
+        "id": "541bfa1eb3700bcbe9c76fc2",
+        "actions": [
+        {
+            "type": "mail",
+            "target": [
+                "test@gmail.com"
+            ]
+        }
+        ],
+       "creationDate": 1411119645083,
+       "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+       "externalId": "6831",
+       "lastUpdateDate": 1411127836926,
+       "status": "Archived"
+    }
+***
+
 ### Delete a draft rule
 
 Delete a specific draft rule for account
