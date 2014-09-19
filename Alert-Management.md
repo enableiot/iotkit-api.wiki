@@ -77,7 +77,91 @@ Get a list of all alerts for the specified account.
         "_id": "541c2642b3700bcbe9c76fc5"
     }
     ]
+
+***
+### Get Alert information
+
+Get specific alert details for the account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
+|alertId|URL Slug|The ID of an Alert|75|
+
+    Request
+    GET /accounts/{accountId}/alerts/{alertId}
     
+    Response 200 OK 
+    {
+    "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+    "alertId": "75",
+    "deviceId": "00-00-00-00-a8-9c",
+    "ruleId": 6832,
+    "ruleName": "rule 2 - basic condition new",
+    "priority": "Low",
+    "triggered": 1402580459000,
+    "created": 1411130946286,
+    "naturalLangAlert": "temperature > 17.2",
+    "conditions": [
+        {
+            "sequence": 1,
+            "condition": "temperature > 17.2",
+            "components": [
+                {
+                    "componentId": "e5f09130-c70e-4082-9801-49833c853493",
+                    "dataType": "Number",
+                    "componentName": "GA9c-3-Temp.Sensor",
+                    "valuePoints": [
+                        {
+                            "timestamp": 1402580459000,
+                            "value": "21"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "status": "New",
+    "updated": 1411130946286,
+    "_id": "541c2642b3700bcbe9c76fc5"
+    }
     
 
 ***
+
+### Reset Alert
+
+Change alert status to - "Closed".
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
+|alertId|URL Slug|The ID of an Alert|75|
+
+    Request
+    PUT /accounts/{accountId}/alerts/{alertId}/reset
+    
+    Response 200 OK 
+
+***
+
+### Reset Alert
+
+Change alert status to - "Closed".
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
+|alertId|URL Slug|The ID of an Alert|75|
+
+    Request
+    PUT /accounts/{accountId}/alerts/{alertId}/reset
+    
+    Response 200 OK 
+
+***
+
+
