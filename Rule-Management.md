@@ -86,6 +86,34 @@ Get a list of all rules for the specified account.
 
 ***
 
+### Get one Rule information
+
+Get specific rule details for the account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+|ruleId|URL Slug|The ID of a Rule|9bd17edc04e3a07f636af4b7be72a0967c19f0ac|
+
+    Request
+    GET /accounts/{accountId}/rules/{ruleId}
+    
+    Response 200 OK (application/json)
+    {
+       "id": "541c09dd63de1a9f63216f63",
+       "creationDate": 1411123677425,
+       "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+       "externalId": "9bd17edc04e3a07f636af4b7be72a0967c19f0ac",
+       "lastUpdateDate": 1411123677425,
+       "name": "draft2",
+       "owner": "test@gmail.com",
+       "status": "Draft"
+    }
+    
+
+***
+
 ### Create a Rule as a Draft
 
 Create a rule with a status - "Draft" for the specified account.
