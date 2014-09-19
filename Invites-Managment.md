@@ -1,1 +1,0 @@
-This API handles Accounts and User related operations
