@@ -48,6 +48,76 @@ A Rule is an association between one or more device's components, a set of condi
     Response 201 CREATED (application/json)
 ***
 
+### Update a Rule
+If rule doesn't exist it create a new one. Cannot be used for update of a draft rule.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+|ruleId|URL Slug|The ID of a Rule|6831|
+
+    Request
+    PUT /accounts/{accountId}/rules/{ruleId}
+
+    {
+        "name": "Test Rule",
+        "description": "This is a test rule",
+        "priority": "Medium",
+        "type": "Regular",
+        "status": "Active",
+        "actions": [
+        {
+            "type": "mail",
+            "target": [
+                "test@gmail.com"
+            ]
+        }
+        ],
+        "conditions": {
+            "operator": "OR",
+            "values": [
+            {
+                "component": {
+                    "dataType": "Number",
+                    "name": "Temp.01.1"
+                },
+                "type": "basic",
+                "values": [
+                    "25"
+                ],
+                "operator": ">"
+            }
+            ]
+        },
+        "resetType": "Automatic",
+        "population": {
+        "ids": [
+            "685.1.1.1"
+        ],
+        "attributes": null
+        }
+    }
+    
+    Response 200 OK
+    {
+        "externalId": "6831",
+        "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+        "creationDate": 1411129409587,
+        "lastUpdateDate": 1411127836926,
+        "status": "Active",
+        "actions": [
+        {
+            "type": "mail",
+            "target": [
+                "test@gmail.com"
+            ]
+        }
+        ],
+        "id": "541c2041b3700bcbe9c76fc4"
+    }
+***
+
 ### Get List of Rules
 
 Get a list of all rules for the specified account.
