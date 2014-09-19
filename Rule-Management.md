@@ -47,3 +47,20 @@ A Rule is an association between one or more device's components, a set of condi
     
     Response 201 CREATED (application/json)
 ***
+
+### Get List of Rules
+
+Get a list of all rules for the specified account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+
+    Request
+    GET /accounts/{accountId}/rules
+
+Response 200 OK (application/json)
+{
+}
+
