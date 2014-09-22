@@ -48,7 +48,7 @@ Get details about invitations send to specific user. User is identified by his e
         "domainId": "be3c1939-ab6d-47de-80a7-6a4261386f6d",
         "_id": "541fdefbc86e0eb48a9f2bfe"
     }
-]
+    ]
 
 ***
 ### Create Invitation
@@ -76,6 +76,27 @@ Create invitation to the account for specific user (identified by email)
        "_id": "541c4c076600b5129892ce7e",
        "subject": "Enable IoT invitation - Intel(r) Corporation",
        "host": "http://localhost"
+    }
+
+***
+
+### Delete invitations 
+
+Delete invitations to an account for a specific user (identified by email). 
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|accountId|URL Slug|The ID of an Account, to which invitations were send|534da46c820cb9f74a0d3de6|
+|email|URL Slug|The email of invitations receiver. His invitations will be removed |534da46c820cb9f74a0d3de6|
+
+    Request
+    DELETE /accounts/{accountId}/invites/{email}
+
+
+    Response 200
+    {
+        "n": 1
     }
 
 ***
