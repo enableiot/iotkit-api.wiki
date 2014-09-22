@@ -1,4 +1,4 @@
-This API handles Invitations related operations
+This API handles Invitations related operations. Invitation to the account can be created by user who is an account administrator. After created, invitation notification will be send as an email message to the specific email account. Invited user has to login into IoT dashboard and the accept/decline received invitation. 
 
 ### Get List of Invitation
 
