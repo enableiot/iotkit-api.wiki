@@ -262,3 +262,21 @@ Delete a specific component for a specific device. All data will be unavailable.
 |------------|------------------|-----------|
 | 1404 | 404 | Device not found |
 | 1412 | 404 | Component to be deleted does not exist |
+
+### List all tags for Devices
+Get a list of all tags from devices for the specified account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+
+    GET /accounts/{accountId}/devices/tags
+	
+    Response 200 (application/json)    
+    [     
+        "tag",
+        "tag2"
+    ]
+	            
+***
