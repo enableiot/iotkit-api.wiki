@@ -280,3 +280,37 @@ Get a list of all tags from devices for the specified account.
     ]
 	            
 ***
+
+### List all attributes of Devices
+Get a list of all devices's attribute for the specified account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+
+    GET /accounts/{accountId}/devices/attributes
+	
+    Response 200  
+    {
+    "Firmware Version": [
+        "3.13.0-32-generic"
+    ],
+    "Model Name": [
+        "x64"
+    ],
+    "agent_version": [
+        "1.5.0"
+    ],
+    "attribute": [
+        "value"
+    ],
+    "hardware_model": [
+        "linux"
+    ],
+    "hardware_vendor": [
+        "Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz"
+    ]
+    }
+	            
+***
