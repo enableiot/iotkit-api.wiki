@@ -81,7 +81,7 @@ Get a list of all alerts for the specified account.
 ***
 ### Get Alert information
 
-Get specific alert details for the account.
+Get specific alert details connected with the account.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
