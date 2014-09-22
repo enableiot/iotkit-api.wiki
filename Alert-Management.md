@@ -132,7 +132,7 @@ Get specific alert details connected with the account.
 
 ### Reset Alert
 
-Change alert status to - "Closed".
+Change alert status to - "Closed". Alert won't be active any more.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
