@@ -1,4 +1,4 @@
-This API handles Invites related operations
+This API handles Invitations related operations
 
 ### Get List of Invitation
 
