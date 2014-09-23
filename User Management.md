@@ -144,3 +144,22 @@ Method set new password for the user. In request body you have put token receive
 
 ***
 
+### Change password
+
+Methods set new password for a user (identified by email).  
+
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+|Content-Type|HTTP Header|Type of body content|application/json|
+| email | URL Slug | The email of an User | 53e95985c8406a147700b94d |
+    
+    Request
+    PUT /users/{email}/change_password
+    {
+        "currentpwd": "Qwerty1",
+        "password": "Qwerty2"
+    }
+
+    Response 200
+
