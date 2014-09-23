@@ -5,6 +5,7 @@ The Alert API is a REST Interface for informing alerts to be analyzed and proces
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 
     Request
     POST /alerts
