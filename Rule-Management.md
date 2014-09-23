@@ -5,6 +5,7 @@ A Rule is an association between one or more device's components, a set of condi
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request
@@ -54,6 +55,7 @@ If rule doesn't exist it create a new one. Cannot be used for update of a draft 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 |ruleId|URL Slug|The ID of a Rule|6831|
 
@@ -191,6 +193,7 @@ Create a rule with a status - "Draft" for the specified account.
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request
@@ -219,6 +222,7 @@ Update the status of the rule. Cannot be used for changing the status of draft r
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 |ruleId|URL Slug|The ID of a Rule|2c6cbf002516cf81913471da4d41daed212bde8f|
 
