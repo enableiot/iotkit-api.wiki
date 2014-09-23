@@ -173,6 +173,7 @@ Add list of comments to the alert.
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
 
