@@ -100,14 +100,15 @@ Delete a User.
 
 In order to change password (for cases in which user do not remember the old one) you have to do following steps:
 
-1. Invoke POST /users/forgot_password. After this step user will receive email with a url to set a new password. In email there will be user's token as a part of resetPassword url. Token is required for successful completion of next steps. Token is unique for user and action.  
-2. Invoke GET /users/forgot_password?token={token}
-3. Invoke PUT
+1. Invoke POST /users/forgot_password. After this step user will receive email with a url, which can be used to set a new password via IoT Dashboard. In email there will be user's token as a part of resetPassword url. Token is required for successful completion of next steps. Token is unique for user and action.  
+2. Invoke PUT /users/forgot_password, with token from email received by user after completion of point 1. In a request body you have to put new password and token.
 
 Details of methods described above:
 
 #### Request change password
-Email 
+
+Methods generate and send email, which can be used to change password. User email has to be specified in request body.  
+
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
@@ -121,28 +122,11 @@ Email
 
     Response 200
 
-#### Request change password
-| Param | Type | Description         | Value    |
-| ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
 
-    
-    Request
-    GET /users/forgot_password?token={token}
+#### Update password
 
+Method set new password for the user. In request body you have put token received in a email (send after invoking POST /users/forgot_password) and the new password.
 
-    Response 200
-    {
-        "email": "test@gmail.com",
-        "type": "password-reset",
-        "expiresAt": "2014-09-23T09:12:25.530Z",
-        "id": "ki2pc9RdnVVSKoN4",
-        "on": 1411459945531,
-        "_id": "54212b69755f60ae51405d85"
-    }
-
-#### Request change password
-In request body you have put token received in a response of GET /users/forgot_password?token={token} (field "id") and the new password.
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
@@ -150,7 +134,7 @@ In request body you have put token received in a response of GET /users/forgot_p
 
     
     Request
-    PUT /users/forgot_password?token={token}
+    PUT /users/forgot_password
     {
        "token":"ki2pc9RdnVVSKoN4",
        "password":"Qwerty2"
