@@ -94,3 +94,69 @@ Delete a User.
     DELETE /users/{userId}
 
     Response 204
+***
+
+### Change forgotten password
+
+In order to change password (for cases in which user do not remember the old one) you have to do following steps:
+
+1. Invoke POST /users/forgot_password. After this step user will receive email with a url to set a new password. In email there will be user's token as a part of resetPassword url. Token is required for successful completion of next steps. Token is unique for user and action.  
+2. Invoke GET /users/forgot_password?token={token}
+3. Invoke PUT
+
+Details of methods described above:
+
+#### Request change password
+Email 
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+|Content-Type|HTTP Header|Type of body content|application/json|
+    
+    Request
+    POST /users/forgot_password
+    {
+        "email":"test@gmail.com"
+    }
+
+    Response 200
+
+#### Request change password
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+
+    
+    Request
+    GET /users/forgot_password?token={token}
+
+
+    Response 200
+    {
+        "email": "test@gmail.com",
+        "type": "password-reset",
+        "expiresAt": "2014-09-23T09:12:25.530Z",
+        "id": "ki2pc9RdnVVSKoN4",
+        "on": 1411459945531,
+        "_id": "54212b69755f60ae51405d85"
+    }
+
+#### Request change password
+In request body you have put token received in a response of GET /users/forgot_password?token={token} (field "id") and the new password.
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+|Content-Type|HTTP Header|Type of body content|application/json|
+
+    
+    Request
+    PUT /users/forgot_password?token={token}
+    {
+       "token":"ki2pc9RdnVVSKoN4",
+       "password":"Qwerty2"
+    }
+
+    Response 200
+
+***
+
