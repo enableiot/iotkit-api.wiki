@@ -4,7 +4,7 @@ The Alert API is a REST Interface for informing alerts to be analyzed and proces
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 
     Request
@@ -49,7 +49,7 @@ Get a list of all alerts for the specified account.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request
@@ -86,7 +86,7 @@ Get specific alert details connected with the account.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
 
@@ -137,7 +137,7 @@ Change alert status to - "Closed". Alert won't be active any more.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
 
@@ -154,7 +154,7 @@ Change status of the Alert. Status should have one of the following values: ['Ne
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
 |statusName|URL Slug|The Name of a new alert status|"Closed"|
@@ -172,7 +172,7 @@ Add list of comments to the alert.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|0d66c8b6-9f4d-4551-a9c8-d356c2dd033d|
 |alertId|URL Slug|The ID of an Alert|75|
