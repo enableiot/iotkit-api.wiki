@@ -76,7 +76,7 @@ Create invitation to the account for specific user (identified by email)
        "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
        "_id": "541c4c076600b5129892ce7e",
        "subject": "Enable IoT invitation - Intel(r) Corporation",
-       "host": "http://localhost"
+       "host": "https://dashboard.us.enableiot.com"
     }
 
 ***
