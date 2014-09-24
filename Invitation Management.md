@@ -14,8 +14,8 @@ Get a list of users invited to the specific account.
     
     Response 200 OK
     [
-        "test@intel.com",
-        "test2@intel.com"
+        "test@example.com",
+        "test2@example.com"
     ]
 
 ***
@@ -27,7 +27,7 @@ Get details about invitations send to specific user. User is identified by his e
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
-|email|URL Slug|The ID of an Account|test@gmail.com|
+|email|URL Slug|The ID of an Account|test@example.com|
 
     Request
     GET /invites/{email}
@@ -35,14 +35,14 @@ Get details about invitations send to specific user. User is identified by his e
     Response 200 OK
     [
     {
-        "email": "test@gmail.com",
+        "email": "test@example.com",
         "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
         "accountName": "Name",
         "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
         "_id": "541c4bcc6600b5129892ce7d"
     },
     {
-        "email": "test@gmail.com",
+        "email": "test@example.com",
         "accountId": "be3c1939-ab6d-47de-80a7-6a4261386f6d",
         "accountName": "account1",
         "domainId": "be3c1939-ab6d-47de-80a7-6a4261386f6d",
@@ -64,14 +64,14 @@ Create invitation to the account for specific user (identified by email)
     Request
     POST /accounts/{accountId}/invites
     {
-      "email": "test@intel.com",
+      "email": "test@example.com",
       "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
       "accountName": "testAccount"
     }
 
     Response 201 Created
     {
-       "email": "test@intel.com",
+       "email": "test@example.com",
        "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
        "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
        "_id": "541c4c076600b5129892ce7e",
