@@ -232,7 +232,7 @@ Add component to an specific device. A component represents either a time series
 	{ 
 		"cid": "436e7e74-6771-4898-9057-26932f5eb7e1",
 		"name": "Temperature Sensor 1",
-		"type": "temperature.v1"
+		"type": "temperature.v1.0"
 	}
 
 #### Errors
