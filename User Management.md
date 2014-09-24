@@ -5,13 +5,13 @@ This API handles Users
     Request
     POST /users
     {
-        "email": "user1@example.com",
+        "email": "girrafeffyss-0685@yopmail.com",
         "password": "Passw0rd"
     }
     
     Response 201 CREATED (application/json)
     { 
-        email: "user1@example.com"
+        email: "girrafeffyss-0685@yopmail.com"
         id: "53e95985c8406a147700b94d"
     }
 
@@ -49,7 +49,7 @@ This API handles Users
             "phone":"123456789",
             "another_attribute":"another_value"
         },
-        "email":"user1@example.com",
+        "email":"girrafeffyss-0685@yopmail.com",
         "termsAndConditions":true,
         "verified":true
     }
@@ -74,7 +74,7 @@ This API handles Users
             "another_attribute":"another_value",
             "new":"next_string_value"
         },
-        "email":"user1@example.com", 
+        "email":"girrafeffyss-0685@yopmail.com", 
         "verified":true,
         "termsAndConditions":true
     }
@@ -117,7 +117,7 @@ Methods generate and send email, which can be used to change password. User emai
     Request
     POST /users/forgot_password
     {
-        "email":"test@gmail.com"
+        "email":"girrafeffyss-0685@yopmail.com"
     }
 
     Response 200
