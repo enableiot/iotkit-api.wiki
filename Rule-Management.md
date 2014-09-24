@@ -22,7 +22,7 @@ A Rule is an association between one or more device's components, a set of condi
         {
           "type": "mail",
           "target": [
-            "girrafeffyss-0685@yopmail.com"
+            "test@example.com"
           ]
         }
       ],
@@ -72,7 +72,7 @@ If rule doesn't exist it create a new one. Cannot be used for update of a draft 
         {
             "type": "mail",
             "target": [
-                "girrafeffyss-0685@yopmail.com"
+                "test@example.com"
             ]
         }
         ],
@@ -112,7 +112,7 @@ If rule doesn't exist it create a new one. Cannot be used for update of a draft 
         {
             "type": "mail",
             "target": [
-                "girrafeffyss-0685@yopmail.com"
+                "test@example.com"
             ]
         }
         ],
@@ -138,7 +138,7 @@ Get a list of all rules for the specified account.
         "externalId": 6831,
         "name": "rule2",
         "description": "test rule",
-        "owner": "girrafeffyss-0685@yopmail.com",
+        "owner": "test@example.com",
         "naturalLanguage": "temperatura Equal 45 Or ",
         "type": "Regular",
         "creationDate": 1411119645083,
@@ -179,7 +179,7 @@ Get specific rule details for the account.
        "externalId": "9bd17edc04e3a07f636af4b7be72a0967c19f0ac",
        "lastUpdateDate": 1411123677425,
        "name": "draft2",
-       "owner": "girrafeffyss-0685@yopmail.com",
+       "owner": "test@example.com",
        "status": "Draft"
     }
     
@@ -210,7 +210,7 @@ Create a rule with a status - "Draft" for the specified account.
         "externalId": "9bd17edc04e3a07f636af4b7be72a0967c19f0ac",
         "lastUpdateDate": 1411123677425,
         "name": "draftRule",
-        "owner": "girrafeffyss-0685@yopmail.com",
+        "owner": "test@example.com",
         "status": "Draft"
     }
 ***
@@ -239,7 +239,7 @@ Update the status of the rule. Cannot be used for changing the status of draft r
         {
             "type": "mail",
             "target": [
-                "girrafeffyss-0685@yopmail.com"
+                "test@example.com"
             ]
         }
         ],
