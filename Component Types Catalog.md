@@ -64,32 +64,32 @@ Get a list of all Component Types, with detailed data for each component (using 
 	HTTP 200 OK
 	[
 		{                        
-                	"id":"temperature.v1.0",
-                	"dimension": "temperature",
-                 	"version": "1.0",
-                	"default": true,
-                 	"type": "sensor",
-                	"dataType":"Number",
-                  	"format": "float",
-                 	"min": 0,
-                	"max": 100,
-                	"measureunit": "Percent (%)",
-                	"display": "Dimmer",
-                 	"href": "<protocol>://<server:port>/cmpcatalog/temperature.v1.0"
+                    "id":"temperature.v1.0",
+                    "dimension": "temperature",
+                    "version": "1.0",
+                    "default": true,
+                    "type": "sensor",
+                    "dataType":"Number",
+                    "format": "float",
+                    "min": 0,
+                    "max": 100,
+                    "measureunit": "Percent (%)",
+                    "display": "Dimmer",
+                    "href": "<protocol>://<server:port>/cmpcatalog/temperature.v1.0"
 		},
 		{                        
-              		"id":"powerswitch.v2.0",
-                	"dimension": "powerswitch",
-                	"version": "2.0",
-                	"default": true,
-                	"type": "sensor",
-               		"dataType":"Number",
-                 	"format": "float",
-               		"min": 0,
-               		"max": 1,
-               		"measureunit": "Boolean",
-               		"display": "Dimmer",
-               		"href": "<protocol>://<server:port>/cmpcatalog/powerswitch.v2.0"
+              	    "id":"powerswitch.v2.0",
+                    "dimension": "powerswitch",
+                    "version": "2.0",
+                    "default": true,
+                    "type": "sensor",
+               	    "dataType":"Number",
+                    "format": "float",
+               	    "min": 0,
+               	    "max": 1,
+               	    "measureunit": "Boolean",
+               	    "display": "Dimmer",
+               	    "href": "<protocol>://<server:port>/cmpcatalog/powerswitch.v2.0"
 		}
 	]
 
