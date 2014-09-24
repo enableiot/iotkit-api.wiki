@@ -175,12 +175,12 @@ Activates a specific device for the specified account.
 	PUT /accounts/{acountId}/devices/{deviceId}/activation
 
 	Parameters	    
-		deviceId (required)
+	     deviceId (required)
 
 	Request (application/json)
 
 	{ 
-		"activationCode": "jq4h6d2b"
+	     "activationCode": "jq4h6d2b"
 	}
 
 	Response 200 (application/json)
