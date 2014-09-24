@@ -6,7 +6,7 @@ Get a list of users invited to the specific account.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request
@@ -26,7 +26,7 @@ Get details about invitations send to specific user. User is identified by his e
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |email|URL Slug|The ID of an Account|test@example.com|
 
     Request
@@ -57,7 +57,7 @@ Create invitation to the account for specific user (identified by email)
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
@@ -87,7 +87,7 @@ Delete invitations to an account for a specific user (identified by email).
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account, to which invitations were send|534da46c820cb9f74a0d3de6|
 |email|URL Slug|The email of invitations receiver. His invitations will be removed |534da46c820cb9f74a0d3de6|
 
