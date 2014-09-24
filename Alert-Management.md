@@ -181,7 +181,7 @@ Add list of comments to the alert.
     POST /accounts/{accountId}/alerts/{alertId}/comments
     [
        {
-          "user": "test@gmail.com",
+          "user": "test@example.com",
           "timestamp": 123233231221,
           "text": "comment"
        }
