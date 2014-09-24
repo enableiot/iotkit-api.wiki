@@ -6,7 +6,7 @@ Submit data from specific device.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Device Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Device Token|Authorization: Bearer eyJ0eX...|
 |DeviceId|URL Slug|The ID of the device from which the data is being submitted|AA-BB-CC-DD-EE-FF-11|
     
     Request (application/json)
@@ -56,7 +56,7 @@ Retrieve data from specific device.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request (application/json)
