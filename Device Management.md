@@ -172,23 +172,21 @@ Activates a specific device for the specified account.
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |deviceId|URL Slug|The ID of a Device|24-a5-80-21-5b-29|
 
-	PUT /accounts/{acountId}/devices/{deviceId}/activation
+    PUT /accounts/{acountId}/devices/{deviceId}/activation
 
 	Parameters	    
 	     deviceId (required)
 
 	Request (application/json)
-
 	{ 
 	     "activationCode": "jq4h6d2b"
 	}
 
 	Response 200 (application/json)
-        {
-            "deviceToken":"eyJ0eX......",
-            "accountId":"ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d"
-        }
-
+    {
+        "deviceToken":"eyJ0eX......",
+        "accountId":"ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d"
+    }
 The device token should be stored 
 
 #### Errors
