@@ -168,7 +168,7 @@ Deletes an Account and all its data.
 ### Update a User associated with an account
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 | accountId | URL Slug |The ID of an Account|321ef007-8449-477f-9ea0-d702d77e64b9|
 | userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
 
