@@ -29,7 +29,7 @@ This API handles Users
 ### Get User information
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 | userId | URL Slug | The ID of a user. This was returned when the user was created. If you don't have the userId but have user credentials, you can obtain an [Authorization Token](Authorization-API#rest-api-for-get-a-new-authorization-token-users) and then get the [Authorization Token Info](Authorization-API#rest-api-for-getting-authorization-token-info). The UserId will be the subject of the token payload. If the result body were converted to a JavaScript object, the userId would be at result["payload"]["sub"] | 53e95985c8406a147700b94d |
 
     Request
@@ -58,7 +58,7 @@ This API handles Users
 ### Update a User
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 | userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
 
     Request
@@ -87,7 +87,7 @@ Delete a User.
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 | userId | URL Slug | The ID of a User | 53e95985c8406a147700b94d |
     
     Request
@@ -111,7 +111,7 @@ Methods generate and send email, which can be used to change password. User emai
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
     
     Request
@@ -129,7 +129,7 @@ Method set new password for the user. In request body you have put token receive
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 
     
@@ -150,7 +150,7 @@ Methods set new password for a user (identified by email).
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer 23094823424y2i3uy4i2u3y4i2i43uy |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 | email | URL Slug | The email of an User | 53e95985c8406a147700b94d |
     
