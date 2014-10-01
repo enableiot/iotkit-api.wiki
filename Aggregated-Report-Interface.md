@@ -4,7 +4,7 @@
 
 |Parameter |Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token (see [API Essentials](API Essentials))|Authorization: Bearer eyJ0eX...|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header| |application/json|
 |accountId|URL Slug|The ID of the required account|534da46c820cb9f74a0d3de6|
 
