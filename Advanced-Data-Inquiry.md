@@ -1,6 +1,6 @@
 **HTTP Method:** `POST`
 
-**URI:** `data/advanced`
+**URI:** `accounts/{accountId}/data/search/advanced`
 
 **Client:** UI 
 
