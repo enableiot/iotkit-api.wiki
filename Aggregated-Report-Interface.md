@@ -1,6 +1,6 @@
 **HTTP Method:** `POST`
 
-**URI:** `{Dashboard_Address}/v1/api/accounts/<accountId>/data/report`
+**URI:** `accounts/{accountId}/data/report`
 
 |Parameter |Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
