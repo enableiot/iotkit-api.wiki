@@ -1,6 +1,6 @@
 **HTTP Method:** `POST`
 
-**URI:** `{AA_Gateway_address}/v1/accounts/<account_id>/dataInquiry/advanced`
+**URI:** `data/advanced`
 
 **Client:** UI 
 
