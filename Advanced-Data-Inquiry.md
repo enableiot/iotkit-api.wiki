@@ -1,8 +1,14 @@
+Advanced Data Inquiry allows querying measurement data (values, location and attributes) for a single account using advanced filtering and sorting.
+
 **HTTP Method:** `POST`
 
 **URI:** `accounts/{accountId}/data/search/advanced`
 
-**Interface Overview:** Allows querying measurement data (values, location and attributes) for a single account using advanced filtering and sorting.
+|Parameter |Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header| |application/json|
+|accountId|URL Slug|The ID of the required account|534da46c820cb9f74a0d3de6|
 
 `advancedDataInquiryRequest` **Message**
 
