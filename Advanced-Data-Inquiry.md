@@ -2,12 +2,6 @@
 
 **URI:** `accounts/{accountId}/data/search/advanced`
 
-**Client:** UI 
-
-**Server:** AA Gateway
-
-**Trigger:** Requests are sent following user interaction with the UI.
-
 **Interface Overview:** Allows querying measurement data (values, location and attributes) for a single account using advanced filtering and sorting.
 
 `advancedDataInquiryRequest` **Message**
@@ -24,11 +18,11 @@
 	"showMeasureLocation" :  <true/false>,
 	"devCompAttributeFilter" : {
 		"filterName1" : ["filter_value1", "filter_value2"],
-		"filterName2" : ["filter_value1", "filter_value2"]…
+		"filterName2" : ["filter_value1", "filter_value2"]
 	},
 	"measurementAttributeFilter" : {
 		"filterName1" : ["filter_value1", "filter_value2"],
-		"filterName2" : ["filter_value1", "filter_value2"]…
+		"filterName2" : ["filter_value1", "filter_value2"]
 	},
 	"valueFilter" : {
 		"value" : ["filter_value1", "filter_value2"]
@@ -39,8 +33,7 @@
 			"sortField1" : "<sort_order>"
 		}, {
 			"sortField2" : "<sort_order>"
-		}
-		…
+		}		
 	]
 }
 ```
@@ -118,20 +111,20 @@ AND (Tags contains "Intel" OR "IOT") AND (componentType = "temperature")
 			"componentId" : "<cid>",
 			"componentType" : "<component_type>",
 			"componentName" : "<component_label>",
-			"samplesHeader" : ["Timestamp", "Value", "lat", "lon", "alt", "att1", "att2", …]
+			"samplesHeader" : ["Timestamp", "Value", "lat", "lon", "alt", "att1", "att2"]
 			"samples" : [
 					["ts", "val", "", "", "", "", "<att2_value>"],
 					["ts", "val", "<lat>", "<lon>", "<alt>", "<att1_value>", ""],
-					["ts", "val", "", "", "", "", ""]…
+					["ts", "val", "", "", "", "", ""]
 					]
 				}, 	
 				{
-				… < component2 > …
+				 < component2 > 
 				}
 			]
 		}, 
 		{
-		… < device2 > …
+		 < device2 > 
 		}
 	]
 }
