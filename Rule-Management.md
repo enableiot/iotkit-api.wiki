@@ -1,6 +1,12 @@
 This API is used to manage Rules.
 A Rule is an association between one or more device's components, a set of conditions for those components, and a number of actions that have to be triggered in case those conditions are met.
 
+### Supported rule action types
+|Type|Target|Description|
+|-----|:--:|--------------------|---------|
+|"mail"|["test@example.com"]|Array of recipients' email addresses|
+|"http"|["http://www.example.com"]|Array of HTTP endpoints where request should be sent. They should expect and accept POST requests.|
+
 ### Create a Rule
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
