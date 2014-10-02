@@ -1,7 +1,7 @@
 The Alert API is a REST Interface for informing alerts to be analyzed and processed by the platform.
  
 ### Create new Alert
-
+Note: PUT request with the same body is sent to rule action target with the 'http' type.
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
