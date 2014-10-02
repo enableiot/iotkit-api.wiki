@@ -1,15 +1,14 @@
+Aggregated Report Interface allows user to query aggregated metrics data in a single account. The reports will enable view of summary data as well as raw level data for managerial and operational purposes.
+
 **HTTP Method:** `POST`
 
 **URI:** `accounts/{accountId}/data/report`
 
 |Parameter |Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX|
 |Content-Type|HTTP Header| |application/json|
 |accountId|URL Slug|The ID of the required account|534da46c820cb9f74a0d3de6|
-
-**Interface Overview:** 
-Allows user to query aggregated metrics data in a single account. The reports will enable view of summary data as well as raw level data for managerial and operational purposes.
 
 Important notes: 
 - Non-numeric metrics are not supported
@@ -29,24 +28,21 @@ Important notes:
 	   	"msgType": "aggregatedReportRequest",
 	   	"startTimestamp": <start_date>,
 	   	"endTimestamp": <end_date>,
-	   	"aggregationMethods": ["<value_type1>", "<value_type2>"…],
-		"dimensions": ["dim1", "dim2"…],
-		"offset": results_index, 
-		"limit": number, 
-		"countOnly":<true/false>,
+	   	"aggregationMethods": ["<value_type1>", "<value_type2>"],
+		"dimensions": ["dim1", "dim2"],
+		"offset": <results_index>, 
+		"limit": <number>, 
+		"countOnly": <true/false>,
 		"outputType": "json", 	
-		"deviceIds":["<device1>", "<device2>"…],
-		"gatewayIds":["<gateway1>", "<gateway2>"…],
-		"componentIds":["<component1>", "<component2>"…],
+		"deviceIds":["<device1>", "<device2>"],
+		"gatewayIds":["<gateway1>", "<gateway2>"],
+		"componentIds":["<component1>", "<component2>"],
 		"sort": [
-			{"sortField1": <"sortOrder">},
-			{"sortField2": <"sortOrder">},
-			...
-			
+			{"sortField1": "<sortOrder>"},
+			{"sortField2": "<sortOrder>"}
 		],
 		"filters": {
-	 		"filterName": ["filter_value1", "filter_value2"],
-	         	…
+	 		"filterName": ["filter_value1", "filter_value2"]	         	
 	    }
 	 }
 
@@ -117,11 +113,10 @@ AND (deviceName = "device A" OR "device B" OR "device C")
 ```
 {
 	"msgType" : "aggregatedReportResponse",
-	"columnHeaders": ["<col1>","<col2>"…] , 
+	"columnHeaders": ["<col1>","<col2>"] , 
 	"data": [
 		["dim1_val1"," dim2_val1", agg_value1, agg_value2],
-		["dim1_val2"," dim2_val2", agg_value1, agg_value2],
-                ...
+		["dim1_val2"," dim2_val2", agg_value1, agg_value2]                
 	],
 	"aggregatedDataStartTimestamp": <real_start_time>,
 	"aggregatedDataEndTimestamp": <real_end_time>
