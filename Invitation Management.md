@@ -64,19 +64,14 @@ Create invitation to the account for specific user (identified by email)
     Request
     POST /accounts/{accountId}/invites
     {
-      "email": "test@example.com",
-      "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
-      "accountName": "testAccount"
+      "email": "test@example.com"
     }
 
     Response 201 Created
     {
        "email": "test@example.com",
-       "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
        "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
-       "_id": "541c4c076600b5129892ce7e",
-       "subject": "Enable IoT invitation - Intel(r) Corporation",
-       "host": "https://dashboard.us.enableiot.com"
+       "_id": "541c4c076600b5129892ce7e"
     }
 
 ***
