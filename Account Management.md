@@ -165,7 +165,7 @@ Deletes an Account and all its data.
     }
     
 
-### Update a User associated with an account
+### Update a User associated with an account (add him to your account)
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
@@ -177,7 +177,8 @@ Deletes an Account and all its data.
     {
         "id": "53fdff4418b547e4241b8358",
         "accounts": {
-            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin"
+            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin",
+            "84234007-1234-477f-9ea0-d702d77eadc3": "user"
         },
         "attributes":{
             "phone":"123456789",
