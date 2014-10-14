@@ -55,7 +55,7 @@ This API handles Users
     }
 ***
 
-### Update a User
+### Update user attributes
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
@@ -63,23 +63,30 @@ This API handles Users
 
     Request
     PUT /users/{userId}
-    {
-        "id":"53e94877c8406a147700b8d6", 
-        "accounts": {
-            "b74729f9-d608-4a23-bef1-93ef57019344":"admin",
-            "f648e7be-06eb-4d21-920c-3e451d585af9":"admin"                
-        }, 
+    {        
         "attributes":{
             "phone":"123456789",
             "another_attribute":"another_value",
             "new":"next_string_value"
-        },
-        "email":"test@example.com", 
-        "verified":true,
+        }
+    }
+    Response 200
+***
+
+### Accept terms and conditions of use
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
+| userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
+
+    Request
+    PUT /users/{userId}
+    {       
         "termsAndConditions":true
     }
     Response 200
 ***
+
 
 ### Delete a User
 
