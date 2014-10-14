@@ -135,57 +135,20 @@ Deletes an Account and all its data.
 
     Response 204 NO CONTENT
 
-### Get user associated with account.
-
-|Param|Type|Description         |Value    |
-|-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
-|accountId|URL Slug|The ID of an Account|321ef007-8449-477f-9ea0-d702d77e64b9|
-
-
-    Request
-    GET /accounts/{accountId}/users
-
-    Response 200 OK (application/json)
-    
-    {
-        "id": "53fdff4418b547e4241b8358",
-        "accounts": {
-            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin"
-        },
-        "attributes":{
-            "phone":"123456789",
-            "another_attribute":"another_value"
-        },
-        "email": "your@email.com",
-        "termsAndConditions": true,
-        "verified": true
-    }
-    
-
-### Update a User associated with an account (add him to your account)
+### Add another user to your account (you need to be an admin )
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 | accountId | URL Slug |The ID of an Account|321ef007-8449-477f-9ea0-d702d77e64b9|
-| userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
+| userId | URL Slug | The ID of User you would like to add account for | 53e95985c8406a147700b94d |
+| role | Param | Role of a user for your account | "user" or "admin" |
 
     Request
     PUT /accounts/{accountId}/users/{userId}
     {
-        "id": "53fdff4418b547e4241b8358",
         "accounts": {
-            "321ef007-8449-477f-9ea0-d702d77e64b9": "admin",
-            "84234007-1234-477f-9ea0-d702d77eadc3": "user"
-        },
-        "attributes":{
-            "phone":"123456789",
-            "another_attribute":"another_value",
-            "new":"next_string_value"
-        },
-        "email": "your@email.com",
-        "termsAndConditions": true,
-        "verified": true
+            "{accountId}": "{role}"
+        }
     }    
     Response 200
 ***
