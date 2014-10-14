@@ -135,7 +135,7 @@ Deletes an Account and all its data.
 
     Response 204 NO CONTENT
 
-### Add another user to your account (you need to be an admin )
+### Add another user to your account (you need to be an admin)
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
