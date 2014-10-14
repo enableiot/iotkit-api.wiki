@@ -105,9 +105,7 @@ Forces the renewal of the Account Activation Code.
     PUT /accounts/{accountId}
     {
         "name": "NEWAccountName",
-        "healthTimePeriod": 86400,
-        "created": 1404415261310,
-        "updated": 1404415261310,
+        "healthTimePeriod": 86400,        
         "exec_interval": 120,
         "base_line_exec_interval": 86400,
         "cd_model_frequency": 604800,
