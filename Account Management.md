@@ -151,4 +151,6 @@ Deletes an Account and all its data.
         }
     }    
     Response 200
+
+Remember that user can be promoted from user to admin, but admin privileges cannot be revoked.
 ***
