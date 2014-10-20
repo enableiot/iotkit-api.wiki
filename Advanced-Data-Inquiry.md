@@ -149,8 +149,8 @@ AND (Tags contains "Intel" OR "IOT") AND (componentType = "temperature")
 |------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | msgType    | advancedDataInquiryResponse | Always “advancedDataInquiryResponse” |
 | accountId  | WaterWorks Inc.          |                                         |
-| startTimestamp | 1391971083468            | Earliest measurement included in response|
-| endTimestamp | 1391972538404            | Latest measurement included in response|
+| startTimestamp | 1391971083468            | Repeats the field sent in the request |
+| endTimestamp | 1391972538404            | Repeats the field sent in the request |
 | componentRowLimit | 10 | **Optional**. repeats the componentRowLimit sent in the request (if sent).         |
 | data | array                  | An array of deviceData objects. If no data exists for the required filters, an empty array will be returned. |
 
