@@ -1,4 +1,4 @@
-The Alert API is a REST Interface for incoming alerts.
+The Alert API is a REST Interface for handling alerts.
 ### Get List of Alerts
 
 Get a list of all alerts for the specified account.
