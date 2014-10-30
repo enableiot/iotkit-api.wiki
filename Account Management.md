@@ -146,6 +146,7 @@ Deletes an Account and all its data.
     Request
     PUT /accounts/{accountId}/users/{userId}
     {
+        "id": "{userId}",
         "accounts": {
             "{accountId}": "{role}"
         }
