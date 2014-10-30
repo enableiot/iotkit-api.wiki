@@ -63,7 +63,8 @@ This API handles Users
 
     Request
     PUT /users/{userId}
-    {        
+    {   
+        "id": "53e95985c8406a147700b94d",
         "attributes":{
             "phone":"123456789",
             "another_attribute":"another_value",
@@ -81,8 +82,9 @@ This API handles Users
 
     Request
     PUT /users/{userId}
-    {       
-        "termsAndConditions":true
+    {      
+        "id": "53e95985c8406a147700b94d",
+        "termsAndConditions": true
     }
     Response 200
 ***
