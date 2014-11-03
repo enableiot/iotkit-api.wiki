@@ -76,10 +76,15 @@ If rule doesn't exist it create a new one. Cannot be used for update of a draft 
         "status": "Active",
         "actions": [
         {
-            "type": "mail",
+            "type": "http",
             "target": [
-                "test@example.com"
-            ]
+                "http://test.com"
+            ],
+            "http_headers":
+             {
+                "header1": "value1",
+                "header2": "value2"
+             }
         }
         ],
         "conditions": {
