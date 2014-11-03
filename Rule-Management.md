@@ -7,6 +7,23 @@ A Rule is an association between one or more device's components, a set of condi
 |"mail"|["test@example.com"]|Array of recipients' email addresses|
 |"http"|["http://www.example.com"]|Array of HTTP endpoints where request should be sent. They should expect and accept POST requests.|
 
+### HTTP endpoint for alerts
+To receive alerts as requests to HTTP endpoint, set "type" in actions section to "http" and "target" in the same section to desired endpoint. Additionally you can add custom HTTP headers to received alerts. To do this, add 
+"http_headers" object to "actions" section if chosen action type is http. Example:
+
+    "actions": [
+    {
+        "type": "http",
+        "target": [
+           "http://test.com"
+        ],
+        "http_headers":
+        {
+           "header1": "value1",
+           "header2": "value2"
+        }
+    }]
+
 ### Create a Rule
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
