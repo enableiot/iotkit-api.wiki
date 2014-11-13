@@ -119,7 +119,7 @@ AND (Tags contains "Intel" OR "IOT") AND (componentType = "temperature")
 			"componentId" : "<cid>",
 			"componentType" : "<component_type>",
 			"componentName" : "<component_label>",
-                        "max":"<max_value>",
+            "max":"<max_value>",
 			"min":"<min_value>",
 			"sum":"<sum_value>",
 			"count":"<count_value>",
