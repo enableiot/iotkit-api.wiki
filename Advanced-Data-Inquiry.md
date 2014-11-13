@@ -22,7 +22,7 @@ Advanced Data Inquiry allows querying measurement data (values, location and att
 	"endTimestamp" :  <end_datetime>,
 	"returnedMeasureAttributes" : ["att_1", "att_2"],
 	"showMeasureLocation" :  <true/false>,
-        "aggregations":<include/exclude/only>,
+    "aggregations":<include/exclude/only>,
 	"devCompAttributeFilter" : {
 		"filterName1" : ["filter_value1", "filter_value2"],
 		"filterName2" : ["filter_value1", "filter_value2"]
