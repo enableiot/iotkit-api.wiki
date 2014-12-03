@@ -14,15 +14,14 @@ Advanced Data Inquiry allows querying measurement data (values, location and att
 
 ```
 {
-	"msgType" : "advancedDataInquiryRequest",
 	"gatewayIds" : ["<gid1>", "<gid2>"],
 	"deviceIds" : ["<did1>", "<did2>"],
 	"componentIds" : ["<cid1>", "<cid2>"],
-	"startTimestamp" :  <start_datetime>,
-	"endTimestamp" :  <end_datetime>,
+	"from" :  <start_datetime>,
+	"to" :  <end_datetime>,
 	"returnedMeasureAttributes" : ["att_1", "att_2"],
 	"showMeasureLocation" :  <true/false>,
-    "aggregations":<include/exclude/only>,
+        "aggregations":<include/exclude/only>,
 	"devCompAttributeFilter" : {
 		"filterName1" : ["filter_value1", "filter_value2"],
 		"filterName2" : ["filter_value1", "filter_value2"]
@@ -49,15 +48,14 @@ Advanced Data Inquiry allows querying measurement data (values, location and att
 
 | ﻿Key                       | Example Value              | Comments                                                                                                                                                                                                                                                       |
 |---------------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| msgType                   | advancedDataInquiryRequest | always advancedDataInquiryRequest                                                                                                                                                                                                                              |
 | gatewayIds                | ["436-e7e", "269-32f"]     | **Optional**. An array of gateway IDs that devices connected to them will be returned in the response.                                                                                                                                                         |
 | deviceIds                 | ["436-e7e", "269-32f"]     | **Optional**. An array of devices IDs to return in the response. If field isn't sent - will return all devices in account.                                                                                                                                     |
 | componentIds              | ["234-f7a", "249-42c"]     | **Optional**. An array of component IDs to return in the response. If field isn't sent - will return all components in account.                                                                                                                                |
-| startTimestamp            | 1391971083468                | Earliest measurement to include in response.                                                                                                                                                                                                                   |
-| endTimestamp              | 1391972538404                | Latest measurement to include in response.                                                                                                                                                                                                                     |
+| from         | 1391971083468                | Earliest measurement to include in response.                                                                                                                                                                                                                   |
+| to              | 1391972538404                | Latest measurement to include in response.                                                                                                                                                                                                                     |
 | returnedMeasureAttributes | ["interval", "intensity"]  | **Optional**. An array of attributes that will be returned for each measurement. If the requested attribute was not sent in the measurement, an empty string will be returned for that attribute.                                                               |
 | showMeasureLocation       | true                       | **Optional**. If set to true, the lat, lon and alt fields will be returned for each measurement. If one of the location fields does not exist in the measurement, a null value will be returned for that field. Possibel Values: _true_, _false_. Default: false. |
-| aggregations  | include                     | **supported from R0.11.0** **Optional**. `include` would add aggregations to the response(Max, Min, Count, Sum, sumSquares) for each component; `only` would not have the samples array; Non-numeric metrics will be ignored during for aggregation calculations. Possible Values: `include`, `exclude`, `only`. Default: `exclude` |
+| aggregations  | include                     | **Optional**. `include` would add aggregations to the response(Max, Min, Count, Sum, sumSquares) for each component; `only` would not have the samples array; Non-numeric metrics will be ignored during for aggregation calculations. Possible Values: `include`, `exclude`, `only`. Default: `exclude` |
 | componentRowLimit  | 10                     | **Optional**. Limits the number of records returned for each component in the response. Can be used in conjuction with the sorting options to get "top" records. |
 | sort      | [{"Timestamp": "Asc"},{"Value": "Desc"}] | **Optional**. An array of sort objects, each has the sort field as a key and the sort order as value. The objects order in the list sets the sorting order within each component. Possible values for the sortField key: _Timestamp_, _Value_. Possible values for sortOrder: _Asc_, _Desc_.|
 | countOnly | true                   | **Optional**. Setting to true will return the number of rows that would have returned from this query. Default: `false`                                                                                                                  |
