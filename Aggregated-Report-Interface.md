@@ -25,9 +25,8 @@ Important notes:
 
 
 	{
-	   	"msgType": "aggregatedReportRequest",
-	   	"startTimestamp": <start_date>,
-	   	"endTimestamp": <end_date>,
+	   	"from": <start_date>,
+	   	"to": <end_date>,
 	   	"aggregationMethods": ["<value_type1>", "<value_type2>"],
 		"dimensions": ["dim1", "dim2"],
 		"offset": <results_index>, 
@@ -49,9 +48,8 @@ Important notes:
 
 |Key |Example Value |Comments |
 |---|---|---|
-| msgType | aggregatedReportRequest | Always "aggregatedReportRequest". Used to validate message type | 
-| startTimestamp | 1391971083468| Earliest measurement to include in response represented by a Unix time integer. |
-| endTimestamp | 1391972538404 | Latest measurement to include in response represented by a Unix time integer. |
+| from | 1391971083468| Earliest measurement to include in response represented by a Unix time integer. |
+| to | 1391972538404 | Latest measurement to include in response represented by a Unix time integer. |
 | aggregationMethods | "average", "min"| A list of aggregation methods that will be returned. Acceptable values: `average`, `min`, `max`, `std`, `count` and `sum`. Default: `average`|
 | dimensions | "timeHour", "componentName", "deviceAttribute_any" | **Optional**. A list of dimensions for measurements aggregation. The list of *Acceptable dimensions values* can be found below. Default: `componentType`|
 | limit | 800 | **Optional**. The maximum number of rows to include in the response.|
