@@ -25,3 +25,5 @@ Send actuation command to the device for specific component (actuator)
     }
     
     Response 200 OK
+
+See the iotkit-agent [README](https://github.com/enableiot/iotkit-agent/blob/master/README.md#8-actuator-request-processing) for more information on how it handles these requests.
