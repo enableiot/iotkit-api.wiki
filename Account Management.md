@@ -32,7 +32,7 @@ This API handles Accounts and User related operations
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
 |Content-Type|HTTP Header|Type of body content|application/json|
-|accountId|URL Slug|The ID of an Account. In order to obtain the Account Id, we need first obtain an [Authorization Token](https://github.com/enableiot/iotkit-agent/wiki/Authorization-API#rest-api-for-get-a-new-authorization-token-users) and then get the [Authorization Token Info](https://github.com/enableiot/iotkit-agent/wiki/Authorization-API#rest-api-for-getting-authorization-token-info)|534da46c820cb9f74a0d3de6|
+|accountId|URL Slug|The ID of an Account. In order to obtain the Account Id, we need first obtain an [Authorization Token](https://github.com/enableiot/iotkit-api/wiki/Authorization#get-user-jwt-token) and then get the [Authorization Token Info](https://github.com/enableiot/iotkit-api/wiki/Authorization#get-user-jwt-token-information)|534da46c820cb9f74a0d3de6|
 
     Request
     GET /accounts/{accountId}
