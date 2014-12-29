@@ -48,7 +48,7 @@ Submit data from specific device.
         ]   
     }
 
-    Response 204
+    Response 201
 ***
 
 ### Retrieve Data
