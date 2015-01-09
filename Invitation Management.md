@@ -78,6 +78,30 @@ Create invitation to the account for specific user (identified by email)
 
 ***
 
+### Accept Invitation
+
+Accept pending invitation for the specific account.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|inviteId|URL Slug|The ID of an Invitation|54afb5b5bee99b947441ae31|
+
+    Request
+    PUT /invites/{inviteId}/status
+    {
+      "accept": true
+    }
+    Response 200 OK
+    {
+        "test@example.com",
+        "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+        "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
+        "accountName": "Account",
+        "_id": "54afb5b5bee99b947441ae31"
+    }
+
+***
 ### Delete invitations 
 
 Delete invitations to an account for a specific user (identified by email). 
