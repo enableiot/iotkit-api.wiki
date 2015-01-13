@@ -138,7 +138,16 @@ When creating a brand new component, dimension and version attributes are used f
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
 |Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The [ID](https://github.com/enableiot/iotkit-agent/wiki/Api-Home#account-id) of an Account. |321ef007-8449-477f-9ea0-d702d77e64b9|
-
+|**Component-Type Parameters**||||
+|dimension|String|Component Type Name|e.g., "temperature"|
+|version|String|API version|1.0 &#124; 2.0|
+|type|String|Component Type|sensor &#124; actuator|
+|dataType|String|Data Type|Number &#124; String &#124; Boolean &#124; ByteString|
+|format|String|Data Format|float &#124; boolean &#124; string &#124; percentage &#124; integer|
+|min *(optional)*|Number|Minimum Value|e.g., -150|
+|max *(optional)*|Number|Maximum Value|e.g., 150|
+|measureunit|String|Units Name|e.g., "Degrees Celsius"|
+|display|String|Data Series Type|"timeSeries" for Numbers<br>"rawData" for String and Boolean<br>"binaryDataRenderer" for ByteString|
     Request
     POST /accounts/{accountId}/cmpcatalog
 	{	
