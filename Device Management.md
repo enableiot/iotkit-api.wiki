@@ -212,7 +212,7 @@ Activates a specific device for the specified account.
         "deviceToken":"eyJ0eX......",
         "accountId":"ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d"
     }
-The device token should be stored 
+The device token should be stored permanently. You will need it to add components to a device and send measurements.
 
 #### Errors
 | Error code | HTTP status code | Rationale |
