@@ -11,6 +11,7 @@ Submit data from specific device.
     
     Request (application/json)
     POST /data/{deviceId}
+    POST /data/admin/{deviceId} (Using admin token)
     {
         "on": 1354741967799,
         "accountId": "550e8400-e29b-41d4-a716-446655440000",
