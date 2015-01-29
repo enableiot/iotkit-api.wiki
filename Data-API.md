@@ -55,6 +55,8 @@ Submit data from specific device.
 ### Retrieve Data
 Retrieve data from specific device.
 
+For all output types, if request would result in 500 000 samples or more, error 413 - Entity too large will be returned.
+
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
