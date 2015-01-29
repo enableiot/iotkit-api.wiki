@@ -171,3 +171,6 @@ AND (Tags contains "Intel" OR "IOT") AND (componentType = "temperature")
 | componentType | humidity_v10                            |                                      |
 | samplesHeader    | "ts", "val", "lat",  "lon", "alt", "measure_accuracy" | Header row for the component's data. Always includes timetsamp (ts) and value (val). Followed by lat, lon, alt (if showMeasureLocation was true) and then the attributes ordered as set in returnedMeasureAttributes. |
 | samples       |  ["1345786321","0.8", "32.1", "34.2", "4.5", "+-2%"] | A list of records, each ordered according to the fields in samplesHeader. All values sent as strings, null values as empty strings.  |
+
+
+If request would result in 500 000 samples or more, error 413 - Entity too large will be returned.
