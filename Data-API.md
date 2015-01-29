@@ -87,8 +87,8 @@ For all output types, if request would result in 500 000 samples or more, error 
 |to|end of the time window, optional|1407979291860|
 |targetFilter|the filter object that will be used to select devices| "criteria" \| "deviceList" (see definition below) |
 |maxItems|number of dataPoints to return. Time period will be devided into this number of windows, and all points in each window will be averaged. DO NOT include maxPoints if you want the actual data values whcih were submitted. | 100 |
-|metrics|array of metrics (data series) to return | "metrics": [ {"id": "e3a48caa-e4c5-46bb-951e-8f9d0a4be516","op": "none"}]|
-|queryMeasureLocation|true to include the geo location of each measurement, optional, false by default. Cannot be true if maxPoints parameter is provided.| true/false|
+|metrics| array of metrics (data series) to return - each object in array contains ID that represents the ID of component. Up to 10 such objects can be provided. | "metrics": [ {"id": "e3a48caa-e4c5-46bb-951e-8f9d0a4be516","op": "none"}]|
+|queryMeasureLocation|true to include the geo location of each measurement, optional, false by default. Cannot be true if maxItems parameter is provided.| true/false|
 |recipients|array of mail message recipients, optional| "recipients": [ "example@gmail.com" ] |
 
 #### from and to
