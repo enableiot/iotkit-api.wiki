@@ -7,6 +7,7 @@ This API handles Users
     {
         "email": "test@example.com",
         "password": "Passw0rd"
+        "termsAndConditions": true
     }
     
     Response 201 CREATED (application/json)
