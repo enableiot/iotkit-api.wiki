@@ -75,22 +75,6 @@ This API handles Users
     Response 200
 ***
 
-### Accept terms and conditions of use
-| Param | Type | Description         | Value    |
-| ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
-| userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
-
-    Request
-    PUT /users/{userId}
-    {      
-        "id": "{userId}",
-        "termsAndConditions": true
-    }
-    Response 200
-***
-
-
 ### Delete a User
 
 Delete a User.
