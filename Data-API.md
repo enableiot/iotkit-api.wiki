@@ -1,5 +1,7 @@
 ### Submit Data
-Submit data from specific device.
+
+Submit data from specific device. You can use REST API capabilities to submit data for specific device and it's component. Device and component have to be registered in the cloud before sending observations.
+
 * `Device location (loc)` should be sent as [_decimal latitude_, _decimal longitude_, _height in meters_] using WGS84 Datum
 
 * `Attributes` should be sent as key:value pairs, where both key and value sent as string
@@ -7,9 +9,9 @@ Submit data from specific device.
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Device Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |DeviceId|URL Slug|The ID of the device from which the data is being submitted|AA-BB-CC-DD-EE-FF-11|
     
-    Request (application/json)
     POST /data/{deviceId}
     POST /data/admin/{deviceId} (Using admin token)
     {
@@ -53,13 +55,14 @@ Submit data from specific device.
 ***
 
 ### Retrieve Data
-Retrieve data from specific device.
+Retrieve data sent to the Cloud. You can use REST API to request data that was submitted to the Cloud.
 
 For all output types, if request would result in 500 000 samples or more, error 413 - Entity too large will be returned.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
 
     Request (application/json)
