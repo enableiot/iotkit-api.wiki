@@ -22,9 +22,9 @@ This API handles authorization
 
 
 ### Get user JWT token information
-| Param | Type | Description         | Value    |
-| ----- | :--: | -------------------- | --------- |
-| Content-Type | HTTP Header | content type | Content-type: application/json|
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
 
     Request
     GET/v1/api/auth/tokenInfo
