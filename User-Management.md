@@ -2,7 +2,12 @@ This API handles Users
 
 ### Create a User
 
-    Request
+Create user - user is a prerequisite for all system usages. After creating user you will be able to perform actions like account creation, updating your user attributes and other.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Content-Type|HTTP Header|Type of body content|application/json|
+
     POST /users
     {
         "email": "test@example.com",
@@ -57,9 +62,13 @@ This API handles Users
 ***
 
 ### Update user attributes
+
+As an user, you can add attributes to your user data. Attributes can be any <key>:<string value> pairs.
+
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
+| Content-Type|HTTP Header|Type of body content|application/json|
 | userId | URL Slug | The ID of an User | 53e95985c8406a147700b94d |
 
     Request
@@ -77,7 +86,7 @@ This API handles Users
 
 ### Delete a User
 
-Delete a User.
+Delete a User. This action will result in deleting your user data, and also accounts if they do not have any other administrators. You will also no longer be able to use your old token. 
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
