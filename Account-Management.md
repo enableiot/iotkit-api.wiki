@@ -136,6 +136,9 @@ Deletes an Account and all its data.
     Response 204 NO CONTENT
 
 ### Change another user privileges to your account (you need to be an admin)
+
+You can upgrade a standard user of your account (who currently has "user" privileges - default for invited users) to an admin. To do so, you have to be an admin of account for which you want to upgrade another user's access.
+
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
