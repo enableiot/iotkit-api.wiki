@@ -105,11 +105,10 @@ Used to create a device. The access token in the header will be used to authenti
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 
 	POST /accounts/{accountId}/devices
-
-	Request (application/json)
 	{ 
 		"deviceId": "24-a5-80-21-5b-29",
 		"gatewayId": "24-a5-80-21-5b-29",
@@ -152,12 +151,11 @@ Update a single device. The device ID (deviceId) cannot be updated as it is the 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |deviceId|URL Slug|The ID of a Device|24-a5-80-21-5b-29|
 
 	PUT /accounts/{acountId}/devices/{deviceId}
-
-	Request (application/json)
 	{
             "gatewayId": "24-a5-80-21-5b-29",
             "name": "Device #1",
@@ -195,14 +193,10 @@ Activates a specific device for the specified account.
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |deviceId|URL Slug|The ID of a Device|24-a5-80-21-5b-29|
 
     PUT /accounts/{acountId}/devices/{deviceId}/activation
-
-	Parameters	    
-	     deviceId (required)
-
-	Request (application/json)
 	{ 
 	     "activationCode": "jq4h6d2b"
 	}
@@ -241,12 +235,11 @@ Add component to an specific device. A component represents either a time series
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Device Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |deviceId|URL Slug|The ID of a Device|24-a5-80-21-5b-29|
 
 	POST /accounts/{accountId}/devices/{deviceId}/components
-
-	Request (application/json)
 	{ 
 		"cid": "436e7e74-6771-4898-9057-26932f5eb7e1",
 		"name": "temp",
