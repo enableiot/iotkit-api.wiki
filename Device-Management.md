@@ -33,32 +33,6 @@ Get a list of all devices for the specified account, with minimal data for each 
         }
     ]
 	
-### List filtered Devices
-Get a list of all devices for the specified account filtered by provided parameters, with minimal data for each device
-
-|Param|Type|Description         |Value    |
-|-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
-|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
-|sort|HTTP parameter|**Optional** Result will be sorted by this field|deviceId/gatewayId/name/status|
-|order|HTTP parameter|**Optional** Sorting order|asc/desc|
-|limit|HTTP parameter|**Optional** Maximum number of returned devices|positive integer|
-|skip|HTTP parameter|**Optional** Returned list offset - if 10 provided, result won't contain first 10 list elements retrieved from database. Default is 0|positive integer|
-|deviceId/gatewayId/name/status|HTTP parameter|**Optional** Filter the result by specific field and value (example: status=created)|desired value - depends on the field|
-
-	GET /accounts/{accountId}/devices?status=created&sort=name&order=desc&limit=1&skip=1
-	
-    Response 200 (application/json)    
-    [
-        { 
-            "deviceId": "24-a5-80-21-5b-3a",
-            "gatewayId": "24-a5-80-21-5b-3a",
-            "name": "Device #3",  
-            "tags": ["US", "California", "Folsom"],
-            "status": "created",
-        }
-    ]            
-***
 ### Get one Device
 Get full detail for specific device for the specified account.	
 
