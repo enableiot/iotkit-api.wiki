@@ -19,9 +19,12 @@ Send actuation command to the device for specific component (actuator)
                                "name":"LED",
                                "value":"1"
                            }
-                       ]
+                       ],
+                   "transport": "either mqtt or ws"
                 }
-           ]
+           ],
+       "complexCommands": [ "complexCommandName" ]
+
     }
     
     Response 200 OK
