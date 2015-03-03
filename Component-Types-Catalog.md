@@ -130,7 +130,7 @@ Get a complete description of a component type specified by Id
 | 5404 | 404 | Component does not exist |
 
 ***
-### Create a new custom Component
+### Create a new custom Component Type
 When creating a brand new component, dimension and version attributes are used for determining if the component exists. If not, a new component is created which auto-generated id results the concatenation of dimension and version values.
 
 |Param|Type|Description|Value|
@@ -186,7 +186,7 @@ When creating a brand new component, dimension and version attributes are used f
 | 5411 | 411 | Invalid parameter name |
 
 ***
-### Update a Component
+### Update a Component Type
 Updates a component type definition by creating a brand new component which definition is composed by the origin component data plus the requested changes having in mind that minor version info (version attribute) is incremented by 1.
 
 |Param|Type|Description|Value|
