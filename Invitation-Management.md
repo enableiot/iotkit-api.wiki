@@ -20,7 +20,7 @@ Get a list of users invited to the specific account.
 
 ***
 
-### Get Invitation list send to specific user
+### Get list of invitations sent to specific user
 
 Get details about invitations send to specific user. User is identified by his email address.
 
