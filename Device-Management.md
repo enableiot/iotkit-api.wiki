@@ -100,7 +100,7 @@ Used to create a device. The access token in the header will be used to authenti
 
 > Device attributes should be sent as key:value pairs, where both key and value are string
 
-> The gatewayId should be the same as the deviceId
+> Device attributes collection can not contain keys: deviceId, deviceName, gatewayId, tags, location, components.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
