@@ -253,6 +253,13 @@ Add component to an specific device. A component represents either a time series
 		"type": "temperature.v1.0"
 	}
 
+#### Parameter descriptions
+| Attribute | description | value |
+|------------|------------------|-----------|
+| cid | component ID | user-defined UUID unique in the whole system - if alreasy exists, error 409 will be returned|
+| name | component name | user-defined name of component |
+| type | type of component | component type - available component types are available in component list for your account|
+
 #### Errors
 | Error code | HTTP status code | Rationale |
 |------------|------------------|-----------|
