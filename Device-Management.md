@@ -238,6 +238,9 @@ Add component to an specific device. A component represents either a time series
 |Content-Type|HTTP Header|Type of body content|application/json|
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |deviceId|URL Slug|The ID of a Device|24-a5-80-21-5b-29|
+|cid|Message Parameter|Unique component ID (user-provided)|436e7e74-6771-4898-9057-26932f5eb7e1|
+|name|Message Parameter|Component Name|temp|
+|type|Message Parameter|Component Type|temperature.v1.0|
 
 	POST /accounts/{accountId}/devices/{deviceId}/components
 	{ 
