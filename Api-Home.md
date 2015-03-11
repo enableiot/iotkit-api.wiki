@@ -6,7 +6,7 @@ This API represents an external service for interacting with the enableiot.com s
 
 Nearly all of the REST methods require an authorization token. There are two types of authorization tokens:
 
-1. Device token - this token is assigned to a device (client) when it activates the device. The token has very limited permissions such as enabling the device to create time series and to send observations for those time series.
+1. Device token - this token is assigned to a device (client) when it activates the device. The token has very limited permissions such as enabling the device to create time series and to send observations for those time series. *Note: this token is only provided when a device is activated. The user should save the token for later use.* 
 
 2. User token - this token is derived using a user's credentials. The token enables access to the user resource, the account resources associated with the user, device resources associates with those account resources, etc.
 
