@@ -119,7 +119,6 @@ Methods generate and send email, which can be used to change password. User emai
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
     
     Request
@@ -137,7 +136,6 @@ Method set new password for the user. In request body you have put token receive
 
 | Param | Type | Description         | Value    |
 | ----- | :--: | -------------------- | --------- |
-| Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
 
     
