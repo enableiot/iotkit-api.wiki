@@ -16,9 +16,12 @@ Create user - user is a prerequisite for all system usages. After creating user 
     }
     
     Response 201 CREATED (application/json)
-    { 
-        email: "test@example.com"
-        id: "53e95985c8406a147700b94d"
+    {
+        "email": "test@example.com",
+        "termsAndConditions": true,
+        "created": 1426084022761,
+        "updated": 1426084022761,
+        "id": "550050b6aabc32d04d60f99b"
     }
 
 #### Results
@@ -41,7 +44,7 @@ Create user - user is a prerequisite for all system usages. After creating user 
     Request
     GET /users/{userId}
     
-    Response 200 OK (application/json)
+    Response* 200 OK (application/json)
     {
         "id":"53e95985c8406a147700b94d",
         "accounts":{
@@ -59,6 +62,8 @@ Create user - user is a prerequisite for all system usages. After creating user 
         "termsAndConditions":true,
         "verified":true
     }
+
+*Response won't contain "accounts" key if user did not create any account nor accept any invitation.
 ***
 
 ### Update user attributes
