@@ -1,6 +1,8 @@
 This API handles Accounts and User related operations
 
 ### Create an Account
+
+Important: After creating account, user Authorization token must be refreshed to access the new account data.
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
 |Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
