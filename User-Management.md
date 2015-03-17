@@ -158,7 +158,7 @@ Methods set new password for a user (identified by email).
 | ----- | :--: | -------------------- | --------- |
 | Authorization | HTTP Header | Access Token | Authorization: Bearer eyJ0eX...|
 |Content-Type|HTTP Header|Type of body content|application/json|
-| email | URL Slug | The email of an User | 53e95985c8406a147700b94d |
+| email | URL Slug | The email of an User | test@example.com|
     
     Request
     PUT /users/{email}/change_password
