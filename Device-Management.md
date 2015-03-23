@@ -96,6 +96,7 @@ Get full detail for specific device for the specified account.
 
 Used to create a device. The access token in the header will be used to authenticate the account on the URL for which this operation is being performed.
 
+> Device ID should consist only A-Z, a-z, 0-9 and - characters
 > Location is optional and only makes sense for stationary devices. It should be sent as [_decimal latitude_, _decimal longitude_, (optional) _height in meters_] using WGS84 Datum.
 
 > Device attributes should be sent as key:value pairs, where both key and value are string
