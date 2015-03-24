@@ -20,11 +20,10 @@ This API handles authorization
 * Notes: This call also refreshes the token.
 
 #### Token expiration:
-User JWT token is valid for 24h. However there are several cases, in which token expires in advance:
-* User create new account.
-* User delete one of his accounts.
-* User has been invited to new account.
-* User account role has been updated, for instance admin privileges was granted for him.
+User JWT token is valid for 24h and contains user access information. On access change, token should be refreshed, to use new privileges. Example situation that require token refresh:
+* User creates new account - to use new account, token must be refreshed
+* User has been invited to new account - to have access to this account, token should be refreshed
+* User account role has been updated, for instance admin privileges were granted - to use new level of access, token must be refreshed 
 
 ***
 
