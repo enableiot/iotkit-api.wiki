@@ -341,3 +341,76 @@ Get a list of all devices's attribute for the specified account.
     }
 	            
 ***
+### Advanced count of Devices
+Counts devices's based on filters.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+|Content-Type|HTTP Header|Type of body content|application/json|
+
+    POST /accounts/{accountId}/devices/search?limit=10&skip=0
+	{
+		"status":{
+			"operator":"like",
+			"value":""
+		},
+		"components":{
+			"operator":"exists",
+			"value": "false"
+			}
+	}
+	
+    Response 200  
+    {
+		"device": {
+			"total": 1
+		}
+	}
+	            
+***
+
+### Advanced search of Devices
+Search devices's based on filters and query parameters.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+|Content-Type|HTTP Header|Type of body content|application/json|
+|limit|Integer|Max size of requested devices|10|
+|limit|Integer|Number of skipped devices|0|
+
+    POST /accounts/{accountId}/devices/search?limit=10&skip=0
+	{
+		"status":{
+			"operator":"like",
+			"value":""
+		},
+		"components":{
+			"operator":"exists",
+			"value": "false"
+			}
+	}
+	
+    Response 200  
+    [
+		{
+			"created": 1427365983710,
+			"deviceId": "dev1",
+			"gatewayId": "dev1",
+			"loc": [
+				58.30452,
+				18.50052,
+				121
+			],
+			"name": "Sample device 1",
+			"status": "active",
+			"tags": [
+				"test"
+			]
+		}
+	]
+	            
+***
