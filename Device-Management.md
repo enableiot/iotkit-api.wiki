@@ -380,7 +380,7 @@ Search devices's based on filters and query parameters.
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |Content-Type|HTTP Header|Type of body content|application/json|
 |limit|Integer|Max size of requested devices|10|
-|limit|Integer|Number of skipped devices|0|
+|skip|Integer|Number of skipped devices|0|
 
     POST /accounts/{accountId}/devices/search?limit=10&skip=0
 	{
