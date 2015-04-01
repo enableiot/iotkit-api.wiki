@@ -72,6 +72,20 @@ To receive alerts as requests to HTTP endpoint, set "type" in actions section to
     Response 201 CREATED (application/json)
 ***
 
+### Clone an existing Rule
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|Content-Type|HTTP Header|Type of body content|application/json|
+|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
+|ruleId|URL Slug|The ID of a Rule|6831|
+
+    Request
+    POST /accounts/{accountId}/rules/clone/{ruleId}
+    
+    Response 200 OK (application/json)
+***
+
 ### Update a Rule
 If rule doesn't exist it create a new one. Cannot be used for update of a draft rule.
 
