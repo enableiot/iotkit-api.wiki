@@ -51,3 +51,23 @@ User JWT token is valid for 24h and contains user access information. On access 
     }
 
 ***
+
+### Get user information
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eXAi....|
+
+    Request
+    GET/v1/api/auth/me
+    
+    Response 200 OK (application/json)
+    {
+        "id": "5524fb12b57077f3012323c2",
+        "created": 1428487559131,
+        "email": "test@example.com",
+        "termsAndConditions": true,
+        "updated": 1428487559131,
+        "verified": true
+    }
+
+***
