@@ -139,3 +139,19 @@ Methods set new password for a user (identified by email).
     }
 
     Response 200
+
+#### Request user verification
+
+Methods generate and send email, which can be used to activate user. User email has to be specified in request body.  
+
+| Param | Type | Description         | Value    |
+| ----- | :--: | -------------------- | --------- |
+|Content-Type|HTTP Header|Type of body content|application/json|
+    
+    Request
+    POST /users/request_user_verification
+    {
+        "email":"test@example.com"
+    }
+
+    Response 200
