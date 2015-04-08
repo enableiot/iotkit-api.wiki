@@ -95,9 +95,5 @@ Delete invitations to an account for a specific user (identified by email).
     DELETE /accounts/{accountId}/invites/{email}
 
 
-    Response 200
-    {
-        "n": 1
-    }
-
+    Response 200 
 ***
