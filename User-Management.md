@@ -99,7 +99,7 @@ Methods generate and send email, which can be used to change password. User emai
     }
 
     Response 200
-
+***
 
 #### Update password
 
@@ -139,6 +139,7 @@ Methods set new password for a user (identified by email).
     }
 
     Response 200
+***
 
 #### Request user verification
 
@@ -155,3 +156,4 @@ Methods generate and send email, which can be used to activate user. User email 
     }
 
     Response 200
+***
