@@ -4,36 +4,8 @@ This API handles Users
 
 Create user - user is a prerequisite for all system usages. After creating user you will be able to perform actions like account creation, updating your user attributes and other.
 
-|Param|Type|Description         |Value    |
-|-----|:--:|--------------------|---------|
-|Content-Type|HTTP Header|Type of body content|application/json|
-
-    POST /users
-    {
-        "email": "test@example.com",
-        "password": "Passw0rd"
-        "termsAndConditions": true
-    }
-    
-    Response 201 CREATED (application/json)
-    {
-        "email": "test@example.com",
-        "termsAndConditions": true,
-        "created": 1426084022761,
-        "updated": 1426084022761,
-        "id": "550050b6aabc32d04d60f99b"
-    }
-
-#### Results
-|HTTP Response|Message|Meaning|
-|-------------|-------|-------|
-| 409 | {"code":2409,"message":"User already exists"} | The email address has already been used |
-| 400 | {"code":2401,"message":"Password too Weak"} | The password does not meet the entropy requirements |
-
-#### Notes:
-1. This request does not require an authentication token. The call will be rate-limited.
- 
-***
+User can be created only using [Dashboard](https://dashboard.us.enableiot.com) because of recaptcha requirements.
+Fill in form with email, password and accept Terms and Conditions. After user activation via link in email sent, you should be able to retrieve userId using [/auth/me](https://github.com/enableiot/iotkit-api/wiki/Authorization#get-user-information) route.
 
 ### Get User information
 | Param | Type | Description         | Value    |
@@ -168,4 +140,3 @@ Methods set new password for a user (identified by email).
     }
 
     Response 200
-
