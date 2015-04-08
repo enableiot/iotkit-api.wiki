@@ -53,7 +53,7 @@ Get details about invitations send to specific user. User is identified by his e
 ***
 ### Create Invitation
 
-Create invitation to the account for specific user (identified by email)
+Creation of invitation to the account for specific user (identified by email) can be done only in [Dashboard](https://dashboard.us.enableiot.com) because of recaptcha requirements.
 
 |Param|Type|Description         |Value    |
 |-----|:--:|--------------------|---------|
