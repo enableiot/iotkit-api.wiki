@@ -51,8 +51,7 @@ As an user, you can add attributes to your user data. Attributes can be any <key
     Request
     PUT /users/{userId}
     {   
-        "id": "{userId}",
-        "attributes":{
+       "attributes":{
             "phone":"123456789",
             "another_attribute":"another_value",
             "new":"next_string_value"
