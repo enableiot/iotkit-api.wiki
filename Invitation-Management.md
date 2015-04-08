@@ -55,27 +55,6 @@ Get details about invitations send to specific user. User is identified by his e
 
 Creation of invitation to the account for specific user (identified by email) can be done only in [Dashboard](https://dashboard.us.enableiot.com) because of recaptcha requirements.
 
-|Param|Type|Description         |Value    |
-|-----|:--:|--------------------|---------|
-|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
-|Content-Type|HTTP Header|Type of body content|application/json|
-|accountId|URL Slug|The ID of an Account|534da46c820cb9f74a0d3de6|
-
-    Request
-    POST /accounts/{accountId}/invites
-    {
-      "email": "test@example.com"
-    }
-
-    Response 201 Created
-    {
-       "email": "test@example.com",
-       "domainId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
-       "accountId": "0d66c8b6-9f4d-4551-a9c8-d356c2dd033d",
-       "accountName": "Account",
-       "_id": "541c4c076600b5129892ce7e"
-    }
-
 ***
 
 ### Accept Invitation
