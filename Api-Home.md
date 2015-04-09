@@ -93,3 +93,4 @@ After working with many developers, these are some of the more common errors we 
 |-------------|-------|-------|
 |400|{"code":400,"message":"Invalid request"}|Malformed JSON|
 |401|Unauthorized|call over http: rather than https: -or- Authorization misspelled -or- Bearer misspelled -or- expired token -or- invalid token|
+|409|Conflict|User/device/component already exists
