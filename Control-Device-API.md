@@ -31,6 +31,36 @@ Send actuation command to the device for specific component (actuator)
 
 See the iotkit-agent [README](https://github.com/enableiot/iotkit-agent/blob/master/README.md#8-actuator-request-processing) for more information on how it handles these requests.
 
+### Save complex command
+Saves multiple simple commands as a complex one which can be later executed as one.
+
+|Param|Type|Description         |Value    |
+|-----|:--:|--------------------|---------|
+|Authorization|HTTP Header|Access Token|Authorization: Bearer eyJ0eX...|
+|accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
+|commandName|URL Slug|Name for command to be created|FlashingLight|
+
+    Request
+    POST /v1/api/accounts/{accounId}/control/commands/{commandName}
+
+    {
+        "commands": [
+            {
+                "componentId":"07db2660-2a86-4425-b9b6-59554f734b41",
+                "transport":"ws",
+                "parameters": [ 
+                    {"name":"LED","value":"1"},
+                    {"name":"LED","value":"0"},
+                    {"name":"LED","value":"1"},
+                    {"name":"LED","value":"0"},
+                    {"name":"LED","value":"1"}
+                ]
+            }
+        ]
+    }
+    
+    Response 200 OK
+
 ### Get list of actuations
 Get list of actuation commands, which was send to the device. By default method returns list of actuations from last 24 hours. There is possibility to get list of actuations from specific period of time, by adding from and to parameters to the url request (see "from and to" paragraph below).  
 
