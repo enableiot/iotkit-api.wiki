@@ -350,7 +350,7 @@ Counts devices's based on filters.
 |accountId|URL Slug|The ID of an Account|ed6c80f7-1914-4d21-bc26-47d0bb5fdf4d|
 |Content-Type|HTTP Header|Type of body content|application/json|
 
-    POST /accounts/{accountId}/devices/search?limit=10&skip=0
+    POST /accounts/{accountId}/devices/count
 	{
 		"status":{
 			"operator":"like",
