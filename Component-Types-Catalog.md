@@ -142,7 +142,7 @@ When creating a brand new component, dimension and version attributes are used f
 |dimension|String|Component Type Name|e.g., "temperature"|
 |version|String|API version|1.0 &#124; 2.0|
 |type|String|Component Type|sensor &#124; actuator|
-|dataType|String|Data Type|Number &#124; String &#124; Boolean &#124; ByteString|
+|dataType|String|Data Type|Number &#124; String &#124; Boolean &#124; ByteArray|
 |format|String|Data Format|float &#124; boolean &#124; string &#124; percentage &#124; integer|
 |min *(optional)*|Number|Minimum Value|e.g., -150|
 |max *(optional)*|Number|Maximum Value|e.g., 150|
