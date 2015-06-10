@@ -138,7 +138,7 @@ Here are some examples:
       "to": <milliseconds from epoch>,
       "targetFilter": {
         "criteria": {
-          "<device_property>": {"operator" : "<in|neq|eq|gt|lt>", "value":"<value_of_property>"}
+          "<device_property>": {"operator" : "<in|neq|eq|like>", "value":"<value_of_property>"}
         }
       },
       "metrics": [
